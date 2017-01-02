@@ -2,8 +2,8 @@ Welcome to the AlgosInHLL wiki!
 
 First topic is Singly LinkList.
 
-Can be implemented using arrays
-Can be implemeneted from scratch
+* Implement using arrays
+* Implement from scratch
 
 Following are the operations :- 
 
